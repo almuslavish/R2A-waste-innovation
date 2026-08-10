@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" width="800" height="600">
+  <rect width="800" height="600" rx="24" fill="#0F172A" />
+  <circle cx="400" cy="300" r="220" fill="#14532D" opacity="0.2"/>
+  <circle cx="400" cy="300" r="160" fill="#16A34A" opacity="0.1"/>
+  <rect x="200" y="150" width="400" height="300" rx="16" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+  
+  <text x="400" y="240" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="28" fill="#FFFFFF">Building a Cleaner Future</text>
+  <text x="400" y="280" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="500" font-size="16" fill="#22C55E">Kaduna &amp; Beyond, Nigeria</text>
+  
+  <g transform="translate(250, 320)">
+    <rect x="0" y="0" width="90" height="70" rx="10" fill="#0F172A" stroke="#16A34A" stroke-width="1"/>
+    <text x="45" y="32" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="16" fill="#22C55E">Collection</text>
+    <text x="45" y="50" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="11" fill="#94A3B8">Smart Pickups</text>
+
+    <rect x="105" y="0" width="90" height="70" rx="10" fill="#0F172A" stroke="#16A34A" stroke-width="1"/>
+    <text x="150" y="32" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="16" fill="#22C55E">Recycling</text>
+    <text x="150" y="50" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="11" fill="#94A3B8">Processing</text>
+
+    <rect x="210" y="0" width="90" height="70" rx="10" fill="#0F172A" stroke="#16A34A" stroke-width="1"/>
+    <text x="255" y="32" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="16" fill="#22C55E">Logistics</text>
+    <text x="255" y="50" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="11" fill="#94A3B8">Tech Platform</text>
+  </g>
+</svg>
