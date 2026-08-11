@@ -60,7 +60,7 @@ export default function Hero() {
             {/* CTA Action Buttons - Desktop & Tablet */}
             <div className="pt-4 flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
               <Link
-                href="#cta"
+                href="/login"
                 className="px-8 py-3.5 text-sm font-bold text-white bg-[#16A34A] hover:bg-[#15803D] rounded-xl transition-all duration-200 shadow-lg shadow-[#16A34A]/25 flex items-center justify-center gap-2 group text-center"
               >
                 <span>Request Pickup</span>
