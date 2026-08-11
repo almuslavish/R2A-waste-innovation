@@ -15,6 +15,6 @@ export const navItems: NavItem[] = [
 export const ctaButtons = {
   requestPickup: {
     title: "Request Pickup",
-    href: "#cta",
+    href: "/login",
   },
 };

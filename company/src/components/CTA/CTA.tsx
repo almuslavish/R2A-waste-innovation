@@ -53,7 +53,7 @@ export default function CTA() {
           {/* Action Buttons */}
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
-              href="#home"
+              href="/login"
               className="w-full sm:w-auto px-8 py-4 rounded-xl bg-[#16A34A] hover:bg-[#15803D] text-white text-sm font-extrabold transition-all duration-200 shadow-xl shadow-[#16A34A]/30 flex items-center justify-center gap-2 group"
             >
               <span>Request Pickup</span>
